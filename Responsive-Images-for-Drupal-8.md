@@ -111,6 +111,7 @@ Then create some media query mixins from those variables.
 ```
 
 Now we add the corresponding image styles. This one will be a catch all and we will use the "Scale" effect and only limit the width based on our breakpoints.
+http://localhost:8000/admin/config/media/image-styles/add
 ![](https://raw.githubusercontent.com/cluke009/words/master/Screenshot%20from%202020-04-29%2011-01-07.png)
 
 Here is what all the image styles look like.
