@@ -1,5 +1,3 @@
-# Responsive Images for Drupal 8
-
 First we are going to install a couple modules. As a prerequisite we need to install the "Responsive Image" module from core. We also intend to use this for css backgrounds to save as much bandwidth as possible. For that we will need to install "[Background Images Formatter](https://www.drupal.org/project/bg_image_formatter)" and "Responsive Background Images Formatter".
 
 `drush en responsive_image bg_image_formatter responsive_bg_image_formatter`
