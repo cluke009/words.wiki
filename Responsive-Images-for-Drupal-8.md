@@ -114,4 +114,4 @@ Now we add the corresponding image styles. This one will be a catch all and we w
 
 `http://localhost:8000/admin/config/media/image-styles`
 
-
+![](Screenshot from 2020-04-29 11-01-07.png)
