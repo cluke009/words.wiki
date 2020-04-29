@@ -121,3 +121,9 @@ Here is what all the image styles look like.
 `http://localhost:8000/admin/config/media/image-styles`
 
 ![](https://raw.githubusercontent.com/cluke009/words/master/Screenshot%20from%202020-04-29%2011-04-04.png)
+
+Next we will add our theme breakpoint group to the responsive image styles and set the fallback to the largest size.
+
+`http://localhost:8000/admin/config/media/responsive-image-style/add`
+
+![](https://raw.githubusercontent.com/cluke009/words/master/FireShot%20Capture%20022%20-%20Add%20responsive%20image%20style%20-%20Humanetics%20-%20localhost.png)
