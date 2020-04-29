@@ -127,3 +127,9 @@ Next we will add our theme breakpoint group to the responsive image styles and s
 `http://localhost:8000/admin/config/media/responsive-image-style/add`
 
 ![](https://raw.githubusercontent.com/cluke009/words/master/FireShot%20Capture%20022%20-%20Add%20responsive%20image%20style%20-%20Humanetics%20-%20localhost.png)
+
+Now we are going to apply the responsive style to our background image field formatter.
+
+`http://localhost:8000/admin/structure/media/manage/image/display`
+
+![](https://raw.githubusercontent.com/cluke009/words/master/Screenshot%20from%202020-04-29%2013-21-04.png)
