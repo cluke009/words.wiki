@@ -133,3 +133,24 @@ Now we are going to apply the responsive style to our background image field for
 `http://localhost:8000/admin/structure/media/manage/image/display`
 
 ![](https://raw.githubusercontent.com/cluke009/words/master/Screenshot%20from%202020-04-29%2013-21-04.png)
+
+If we inspect the source of a page that uses this field formatter we will see some additional code.
+
+```css
+<style media="(min-width: 0px)">#paragraph-stripe-1 {
+  background-image: url('/sites/default/files/styles/responsive_sm/public/2020-04/humanetics_homepage_hero.jpg?itok=-TpY42Xd');
+}
+
+</style><style media="all and (min-width: 376px) and (max-width: 768px)">#paragraph-stripe-1 {
+  background-image: url('/sites/default/files/styles/responsive_md/public/2020-04/humanetics_homepage_hero.jpg?itok=uhj-R_v-');
+}
+
+</style><style media="all and (min-width: 769px) and (max-width: 1037px)">#paragraph-stripe-1 {
+  background-image: url('/sites/default/files/styles/responsive_lg/public/2020-04/humanetics_homepage_hero.jpg?itok=cFjs_0VX');
+}
+
+</style><style media="all and (min-width: 1038px)">#paragraph-stripe-1 {
+  background-image: url('/sites/default/files/styles/responsive_xl/public/2020-04/humanetics_homepage_hero.jpg?itok=siVvvI-j');
+}
+
+</style>```
