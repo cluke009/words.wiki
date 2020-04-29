@@ -116,4 +116,5 @@ Now we add the corresponding image styles. This one will be a catch all and we w
 Here is what all the image styles look like.
 
 `http://localhost:8000/admin/config/media/image-styles`
+
 ![](https://raw.githubusercontent.com/cluke009/words/master/Screenshot%20from%202020-04-29%2011-04-04.png)
